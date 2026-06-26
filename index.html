@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="box">
+        <div class="tab-box">
+            <p id="First-tab" class="tabs" onclick="switchTab('0')">First Tab</p>
+            <p id="Second-tab" class="tabs" onclick="switchTab('1')">Second Tab</p>
+            <p id="Third-tab" class="tabs" onclick="switchTab('2')">Third Tab</p>
+            <p id="Fourth-tab" class="tabs" onclick="switchTab('3')">Fourth Tab</p>
+        </div>
+
+        <div class="note-section">
+            <p class="note">Clicking each tab should hide the content of the other tab and show the content of clicked tab. By default, enable the first tab.</p>
+            <p id="activetab" class="dark-tab"></p>
+            <p class="note">Add some dummy content or just add a simple text showing the tab.</p>
+<script src="script.js">
+</script>
+        </div>
+    </div>
+</body>
+</html>
